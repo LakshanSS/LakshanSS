@@ -2,7 +2,7 @@
 
 # Hi, I'm Lakshan Sivagnanasothy 👋 
 
-**Senior Software Engineer @ [WSO2](https://wso2.com)**
+**Senior Software Engineer @ [Choreo Labs (WSO2)](https://choreolabs.com/)**
 
 I am a senior software engineer with over **7+ years of experience** (including 6+ years of full-time engineering at [Choreo Labs (WSO2](https://choreolabs.com/)). I build the systems that build the future — specializing in scalable cloud-native infrastructure and Internal Developer Platforms (IDPs) that redefine the developer experience.
 
