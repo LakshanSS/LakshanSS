@@ -13,7 +13,7 @@ Currently, I am a core team member of **[OpenChoreo](https://www.cncf.io/project
 ### 🚀 What I'm working on now
 **[OpenChoreo](https://openchoreo.dev/)** is an open-source, developer platform for Kubernetes offering development and architecture abstractions, a Backstage-powered developer portal, application CI/CD, GitOps, and observability. It composes [CNCF](https://www.cncf.io/) and complementary projects into a modular, extensible framework that provides both strong governance for platform engineers and simplified abstractions for developers.
 
-**[Choreo Cloud](https://console.cloud.choreolabs.com)** One place to govern their AI and the digital systems it depends on. From a single management plane, teams can control AI and MCP traffic, give every agent its own identity and access rules, and govern the APIs, integrations and identities those agents use. 
+**[Choreo Cloud](https://console.cloud.choreolabs.com)** One place to govern AI and the digital systems it depends on. From a single management plane, teams can control AI and MCP traffic, give every agent its own identity and access rules, and govern the APIs, integrations and identities those agents use. 
 
 ### 🏛 Previous Work & Contributions
 Throughout my career at Choreo Labs (WSO2), I have contributed to several core products and open-source ecosystems:
